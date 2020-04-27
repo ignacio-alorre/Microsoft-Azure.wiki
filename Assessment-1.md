@@ -53,12 +53,12 @@ Which resource type and signal should you use to create the alert in Azure Monit
 
 You are implementing automatic tuning mode for Azure SQL databases.
 Automatic tuning is configured as shown in the following table.
-
+```
 Option 		|	 Server Level 		|	 Database Level
 force plan 		Inherited 			 Inherited
 create index 		Inherited 			 Inherited
 drop index 		Inherited 			 Inherited
-
+```
 
 For each of the following statements, select Yes if the statement is true. Otherwise, select No.
 
