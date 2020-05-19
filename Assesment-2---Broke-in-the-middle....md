@@ -46,8 +46,9 @@ Which component should you use to load SQL datawarehouse :
 
 Which component should you use for Extract Sql data on-premises? 
 
-* Self-hosted integration runtime
-* Azure-SSIS integration runtime ??
+* Self-hosted integration runtime ??
+* Azure-SSIS integration runtime
 * Azure integration runtime
 * Source
-###Question 3
+
+### Question 4
