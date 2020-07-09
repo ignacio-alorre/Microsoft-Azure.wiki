@@ -288,12 +288,12 @@ You need to optimize performance for the Azure Stream Analytics job.
 
 Which two actions should you perform? Each correct answer present part of the solution.
 
-A. Implement event ordering
-B. Scale the SU count for the job up
-C. Implement Azure Stream Analytics user-defined functions (UDF)
-D. Scale the SU count for the job down
-E. Implement query parallelization by partitioning the data output
-F. Implement query parallelization by partitioning the data input
+A. Implement event ordering<br>
+B. Scale the SU count for the job up<br>
+C. Implement Azure Stream Analytics user-defined functions (UDF)<br>
+D. Scale the SU count for the job down<br>
+E. Implement query parallelization by partitioning the data output<br>
+F. Implement query parallelization by partitioning the data input<br>
 
 * BF
 * AB
@@ -441,9 +441,9 @@ Automatic tuning is configured as shown in the following table.
 
 Option 		|	 Server Level 		|   Database Level
 -------------------------------------------------------
-force plan 			Inherited 			Inherited
+force plan 		Inherited 			Inherited
 create index 		Inherited 			Inherited
-drop index 			Inherited 			Inherited
+drop index 		Inherited 			Inherited
 
 
 
