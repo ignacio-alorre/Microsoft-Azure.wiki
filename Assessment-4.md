@@ -165,12 +165,11 @@ You need to improve the performance of the process.
 
 Which two changes should you make? Each correct answer presents a complete solution.
 
-A. Combine the daily log files for all servers into one file
-B. Increase the value of the mapreduce.map.memory parameter
-C. Move the log files into folders so that each day’s logs are in their own folder
-D. Increase the number of worker nodes
-E. Increase the value of the hive.tez.container.size parameter
-
+A. Combine the daily log files for all servers into one file<br>
+B. Increase the value of the mapreduce.map.memory parameter<br>
+C. Move the log files into folders so that each day’s logs are in their own folder<br>
+D. Increase the number of worker nodes<br>
+E. Increase the value of the hive.tez.container.size parameter<br>
 
 * AC
 * AB
@@ -185,13 +184,12 @@ You need to optimize performance for the Azure Stream Analytics job.
 
 Which two actions should you perform? Each correct answer present part of the solution.
 
-A. Implement event ordering
-B. Scale the SU count for the job up
-C. Implement Azure Stream Analytics user-defined functions (UDF)
-D. Scale the SU count for the job down
-E. Implement query parallelization by partitioning the data output
-F. Implement query parallelization by partitioning the data input
-
+A. Implement event ordering<br>
+B. Scale the SU count for the job up<br>
+C. Implement Azure Stream Analytics user-defined functions (UDF)<br>
+D. Scale the SU count for the job down<br>
+E. Implement query parallelization by partitioning the data output<br>
+F. Implement query parallelization by partitioning the data input<br>
 
 * BF
 * AB
@@ -202,13 +200,12 @@ F. Implement query parallelization by partitioning the data input
 
 Which two metrics should you use to identify the appropriate RU/s for the telemetry data? Each correct answer presents part of the solution.
 
-A. Number of requests
-B. Number of requests exceeded capacity
-C. End to end observed read latency at the 99th percentile
-D. Session consistency
-E. Data + Index storage consumed
-F. Avg Troughput/s
-
+A. Number of requests<br>
+B. Number of requests exceeded capacity<br>
+C. End to end observed read latency at the 99th percentile<br>
+D. Session consistency<br>
+E. Data + Index storage consumed<br>
+F. Avg Troughput/s<br>
 
 AE
 AB
@@ -263,7 +260,6 @@ You need to identify when a user attempts to infer data from the masked columns.
 
 What should you use?
 
-
 * Azure Advanced Threat Protection (ATP)
 * custom masking rules
 * Transparent Data Encryption (TDE)
@@ -281,12 +277,11 @@ You need to configure Azure Monitor while minimizing administrative effort.
 Which three actions should you perform? Each correct answer presents part of the solution.
 
 
-A. Create a new action group to email alerts@contoso.com.
-B. Use alerts@contoso.com as an alert email address.
-C. Use all security operations as a condition.
-D. Use all Azure SQL Database servers as a resource.
-E. Query audit log entries as a condition.
-
+A. Create a new action group to email alerts@contoso.com.<br>
+B. Use alerts@contoso.com as an alert email address.<br>
+C. Use all security operations as a condition.<br>
+D. Use all Azure SQL Database servers as a resource.<br>
+E. Query audit log entries as a condition.<br>
 
 ACD
 ABC
@@ -370,11 +365,11 @@ A company has a SaaS solution that uses Azure SQL Database with elastic pools. T
 Which two factors affect your costs when sizing the Azure SQL Database elastic pools? Each correct answer presents a complete solution.
 
 
-A. maximum data size
-B. number of databases
-C. eDTUs consumption
-D. number of read operations
-E. number of transactions
+A. maximum data size<br>
+B. number of databases<br>
+C. eDTUs consumption<br>
+D. number of read operations<br>
+E. number of transactions<br>
 
 * AC
 * AB
@@ -413,12 +408,11 @@ You need to configure the storage account.
 Which two actions should you perform? Each correct answer presents part of the solution.
 
 
-A. Configure the storage account to log read, write and delete operations for service type Blob
-B. Use the AzCopy tool to download log data from $logs/blob
-C. Configure the storage account to log read, write and delete operations for service-type table
-D. Use the storage client to download log data from $logs/table
-E. Configure the storage account to log read, write and delete operations for service type queue
-
+A. Configure the storage account to log read, write and delete operations for service type Blob<br>
+B. Use the AzCopy tool to download log data from $logs/blob<br>
+C. Configure the storage account to log read, write and delete operations for service-type table<br>
+D. Use the storage client to download log data from $logs/table<br>
+E. Configure the storage account to log read, write and delete operations for service type queue<br>
 
 AB
 BC
@@ -437,13 +431,12 @@ You need to implement the solution.
 Which three technologies should you implement? Each correct answer presents part of the solution.
 
 
-A. Premium service tier
-B. Virtual machine Scale Sets
-C. Basic service tier
-D. SQL Data Sync
-E. Always On availability groups
-F. Zone-redundant configuration
-
+A. Premium service tier<br>
+B. Virtual machine Scale Sets<br>
+C. Basic service tier<br>
+D. SQL Data Sync<br>
+E. Always On availability groups<br>
+F. Zone-redundant configuration<br>
 
 * AEF
 * ABC
@@ -480,11 +473,11 @@ You need to determine which API to use for the database model and type.
 Which two APIs should you use?
 
 
-A. Table API
-B. MongoDB API
-C. Gremlin API
-D. SQL API
-E. Cassandra API
+A. Table API<br>
+B. MongoDB API<br>
+C. Gremlin API<br>
+D. SQL API<br>
+E. Cassandra API<br>
 
 * BE
 * AB
@@ -513,7 +506,6 @@ A company manages several on-premises Microsoft SQL Server databases.
 You need to migrate the databases to Microsoft Azure by using a backup process of Microsoft SQL Server.
 
 Which data technology should you use?
-
 
 * Azure SQL Database single database
 * Azure SQL Data Warehouse
