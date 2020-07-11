@@ -806,3 +806,191 @@ How should you configure the storage account? To answer, drag the appropriate Co
 Answer
 * Account type: StorageV2
 * Replication type: RA-GRS
+
+### Q32-Q33-Q34-Q35
+
+**General Overview**<br>
+Litware, Inc, is an international car racing and manufacturing company that has 1,000 employees. Most employees are located in Europe. The company supports racing teams that complete in a worldwide racing series.
+
+**Physical Locations**<br>
+Litware has two main locations: a main office in London, England, and a manufacturing plant in Berlin, Germany.
+
+During each race weekend, 100 engineers set up a remote portable office by using a VPN to connect the datacentre in the London office. The portable office is set up and torn down in approximately 20 different countries each year.
+
+**Existing environment**
+
+**Race Central**<br>
+During race weekends, Litware uses a primary application named Race Central. Each car has several sensors that send real-time telemetry data to the London datacentre. The data is used for real-time tracking of the cars.
+
+Race Central also sends batch updates to an application named Mechanical Workflow by using Microsoft SQL Server Integration Services (SSIS).
+
+The telemetry data is sent to a MongoDB database. A custom application then moves the data to databases in SQL Server 2017. The telemetry data in MongoDB has more than 500 attributes. The application changes the attribute names when the data is moved to SQL Server 2017.
+
+The database structure contains both OLAP and OLTP databases.
+
+**Mechanical Workflow**<br>
+Mechanical Workflow is used to track changes and improvements made to the cars during their lifetime.
+
+Currently, Mechanical Workflow runs on SQL Server 2017 as an OLAP system.
+
+Mechanical Workflow has a named Table1 that is 1 TB. Large aggregations are performed on a single column of Table 1.
+
+**<u>Requirements</u>**
+
+**Planned Changes**
+
+Litware is the process of rearchitecting its data estate to be hosted in Azure. The company plans to decommission the London datacentre and move all its applications to an Azure datacentre.
+
+**Technical Requirements**<br>
+Litware identifies the following technical requirements:
+
+* Data collection for Race Central must be moved to Azure Cosmos DB and Azure SQL Database. The data must be written to the Azure datacentre closest to each race and must converge in the least amount of time.
+* The query performance of Race Central must be stable, and the administrative time it takes to perform optimizations must be minimized.
+* The datacentre for Mechanical Workflow must be moved to Azure SQL data Warehouse.
+* Transparent data encryption (IDE) must be enabled on all data stores, whenever possible.
+* An Azure Data Factory pipeline must be used to move data from Cosmos DB to SQL Database for Race Central. If the data load takes longer than 20 minutes, configuration changes must be made to Data Factory.
+* The telemetry data must migrate toward a solution that is native to Azure.
+* The telemetry data must be monitored for performance issues. You must adjust the Cosmos DB Request
+* Units per second (RU/s) to maintain a performance SLA while minimizing the cost of the Ru/s.
+
+**Data Masking Requirements**<br>
+During rare weekends, visitors will be able to enter the remote portable offices. Litware is concerned that some proprietary information might be exposed. The company identifies the following data masking requirements for the Race Central data that will be stored in SQL Database:
+
+* Only show the last four digits of the values in a column named SuspensionSprings.
+* Only Show a zero value for the values in a column named ShockOilWeight.
+
+### Q32
+
+You need to build a solution to collect the telemetry data for Race Control.
+What should you use?
+
+**API:**<br>
+* Cassandra
+* Gremlin
+* MongoDB
+* SQL Table
+
+**Consistency level:**<br>
+* Eventual
+* Session
+* Strong
+
+Answer
+API: SQL Table [Since the migration is to a SQL Database]
+Consistency level: Strong [They want a stable solution]
+
+### Q33
+
+On which data store you configure TDE to meet the technical requirements?
+
+A. Cosmos DB<br>
+B. SQL Data Warehouse<br>
+C. SQL Database<br>
+
+Answer
+B
+
+### Q34
+
+You are building the data store solution for Mechanical Workflow.
+
+How should you configure Table1?
+
+**Table Type**:<br>
+* Hash distributed
+* Replicated
+* Round-robin
+
+**Index Type**:<br>
+* Clustered
+* Clustered columnstore
+* Heap
+* Non-clustered
+
+Answer
+[The Mechanical workflow has a 1TB table which suffers large aggregations **on a single column**]
+* Table Type: Hash distributed
+* Index Type: Clustered columnstore
+
+### Q35
+
+Which masking functions should you implement for each column to meet the data masking requirements?
+
+**ShockOilWeight:**<br>
+* Credit card
+* Default
+* Email
+* Random number
+
+**Suspension Springs**<br>
+* Credit card
+* Default
+* Email
+* Random number
+
+Answer:
+* ShockOilWieght: Default
+* Suspension Springs: Credit card
+
+### Q36
+
+You develop a data ingestion process that will import data to a Microsoft Azure SQL Data Warehouse. The data to be ingested resides in parquet files stored in an Azure Data Lake Gen 2 storage account.
+
+You need to load the data from the Azure Data Lake Gen 2 storage account into the Azure SQL Data Warehouse.
+
+<u>Solution 1:</u><br>
+1. Use Azure Data Factory to convert the parquet files to CSV files<br>
+2. Create an external data source pointing to the Azure storage account<br>
+3. Create an external file format and external table using the external data source<br>
+4. Load the data using the INSERT…SELECT statement<br>
+
+Does the solution meet the goal?<br>
+A. Yes<br>
+B. No
+
+Answer
+B
+
+<u>Solution 2:</u><br>
+1. Create an external data source pointing to the Azure storage account<br>
+2. Create an external file format and external table using the external data source<br>
+3. Load the data using the INSERT…SELECT statement<br>
+
+Does the solution meet the goal?
+A. Yes
+B. No
+
+Answer
+No
+
+
+<u>Solution 3:</u><br>
+1. Create an external data source pointing to the Azure storage account<br>
+2. Create a workload group using the Azure storage account name as the pool name<br>
+3. Load the data using the INSERT…SELECT statement<br>
+
+Does the solution meet the goal?<br>
+A. Yes<br>
+B. No<br>
+
+Correct Answer:
+B
+
+### Q37
+
+You develop data engineering solutions for a company.
+
+You must integrate the company’s on-premises Microsoft SQL Server data with Microsoft Azure SQL Database.
+Data must be transformed incrementally.
+
+You need to implement the data integration solution.
+
+Which tool should you use to configure a pipeline to copy data?
+
+A. Use the Copy Data tool with Blob storage linked service as the source<br>
+B. Use Azure PowerShell with SQL Server linked service as a source<br>
+C. Use Azure Data Factory UI with Blob storage linked service as a source<br>
+D. Use the .NET Data Factory API with Blob storage linked service as the source<br>
+
+Answer
+C
