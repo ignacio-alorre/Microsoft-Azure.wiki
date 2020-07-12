@@ -994,3 +994,379 @@ D. Use the .NET Data Factory API with Blob storage linked service as the source<
 
 Answer
 C
+
+### Q38
+
+A company runs Microsoft Dynamics CRM with Microsoft SQL Server on-premises. SQL Server Integration Services (SSIS) packages extract data from Dynamics CRM APIs, and load the data into a SQL Server data warehouse.
+
+The datacenter is running out of capacity. Because of the network configuration, you must extract on premises data to the cloud over https. You cannot open any additional ports. The solution must implement the least amount of effort.
+
+You need to create the pipeline system. Which component should you use?
+
+**Extract SQL data on-premises:**<br>
+* Self-hosted integration runtime
+* Azure-SSIS integration runtime
+* Azure integration runtime
+* Source
+
+**Load SQL data warehouse**<br>
+* Self-hosted integration runtime
+* Azure-SSIS integration runtime
+* Azure integration runtime
+* Sink
+
+Answer
+* **Extract SQL data on-premises**: Source
+* **Load SQL data warehouse**: Self-hosted integration runtime
+
+### Q39
+
+You develop data engineering solutions for a company.
+
+A project requires analysis of real-time Twitter feeds. Posts that contain specific keywords must be stored and processed on Microsoft Azure and then displayed by using Microsoft Power BI. You need to implement the solution.
+
+Which five actions should you perform in sequence?
+
+**Actions**<br>
+* Create an HDInsight cluster with the Hadoop cluster type
+* Create a Jupyter Notebook
+* Run a job that uses the Spark Streaming API to ingest data from Twitter
+* Create a Runbook
+* Create an HDInsight cluster with the Spark cluster type
+* Create a table
+* Load the hvac table into Power BI Desktop
+
+Answer
+* Create an HDInsight cluster with the Spark cluster type
+* Create a Jupyter Notebook
+* Create a hvac table
+* Run a job that uses the Spark Streaming API to ingest data from Twitter
+* Load the hvac table into Power BI Desktop
+
+
+### Q40
+
+Your company manages on-premises Microsoft SQL Server pipelines by using a custom solution.
+
+The data engineering team must implement a process to pull data from SQL Server and migrate it to Azure Blob storage. The process must orchestrate and manage the data lifecycle.
+
+You need to configure Azure Data Factory to connect to the on-premises SQL Server database.
+
+Which three actions should you perform in sequence?
+
+**Actions**<br>
+* Create an Azure Data Factory resource
+* Configure a self-hosted integration runtime
+* Create a virtual private network (VPN) connection from on-premises to Microsoft Azure
+* Create a database master key on SQL Server
+* Backup the database and send it Azure Blob storage
+* Configure the on-premises SQL Server instance with an integration runtime
+
+**Answer**
+* Create a virtual private network (VPN) connection from on-premises to Microsoft Azure
+* Create an Azure Data Factory resource
+* Configure a self-hosted integration runtime
+
+### Q41
+
+You are designing a new Lambda architecture on Microsoft Azure.
+
+The real-time processing layer must meet the following requirements:
+
+Ingestion:
+* Receive millions of events per second
+* Act as a fully managed Platform-as-a-Service (PaaS) solution
+* Integrate with Azure Functions
+
+Stream processing:
+* Process on a per-job basis
+* Provide seamless connectivity with Azure services
+* Use a SQL-based query language
+
+Analytical data store:
+* Act as a managed service
+* Use a document store
+* Provide data encryption at rest
+
+You need to identify the correct technologies to build the Lambda architecture using minimal effort. Which technologies should you use? To answer, select the appropriate options in the answer area.
+
+**Ingestion**<br>
+* HDInsight Kafka
+* Azure Event Hub
+* HDInsight Storm
+* HDInsight Spark
+
+**Stream processing**<br>
+* Azure Stream Analytics
+* HDInsight with Spark Streaming
+* Azure Cosmos DB Change Feed
+* Azure Analysis Services
+
+**Analytical Data Store**<br>
+* Hive LLAP on HDInsight
+* Azure Analysis Services
+* Azure Cosmos DB
+* SQL Data Warehouse
+
+Answer
+* **Ingestion**: Azure Event Hub
+* **Stream processing**: Azure Stream Analytics
+* **Analytical Data Store**: SQL Data Warehouse
+
+### Q42
+
+You develop data engineering solutions for a company.
+
+You need to ingest and visualize real-time Twitter data by using Microsoft Azure.
+
+Which three technologies should you use?
+
+A. Event Grid topic<br>
+B. Azure Stream Analytics Job that queries Twitter data from an Event Hub<br>
+C. Azure Stream Analytics Job that queries Twitter data from an Event Grid<br>
+D. Logic App that sends Twitter posts which have target keywords to Azure<br>
+E. Event Grid subscription<br>
+F. Event Hub instance<br>
+
+Answer
+* Event Hub instance
+* Logic App that sends Twitter posts which have target keywords to Azure
+* Azure Stream Analytics Job that queries Twitter data from an Event Hub
+
+### Q43
+
+Each day, company plans to store hundreds of files in Azure Blob Storage and Azure Data Lake Storage. The company uses the parquet format.
+
+You must develop a pipeline that meets the following requirements:
+
+* Process data every six hours
+* Offer interactive data analysis capabilities
+* Offer the ability to process data using solid-state drive (SSD) caching
+* Use Directed Acyclic Graph(DAG) processing mechanisms
+* Provide support for REST API calls to monitor processes
+* Provide native support for Python
+* Integrate with Microsoft Power BI
+
+You need to select the appropriate data technology to implement the pipeline.
+
+Which data technology should you implement?
+
+A. Azure SQL Data Warehouse<br>
+B. HDInsight Apache Storm cluster<br>
+C. Azure Stream Analytics<br>
+D. HDInsight Apache Hadoop cluster using MapReduce<br>
+E. HDInsight Spark cluster<br>
+
+Answer
+B
+
+### Q44
+
+A company is deploying a service-based data environment. You are developing a solution to process this data.
+
+The solution must meet the following requirements:
+
+* Use an Azure HDInsight cluster for data ingestion from a relational database in a different cloud service
+* Use an Azure Data Lake Storage account to store processed data
+* Allow users to download processed data
+
+You need to recommend technologies for the solution.
+
+Which technologies should you use?
+
+**Ingest**<br>
+* RevoScaleR
+* Apache Sqoop
+* Apache DistCp
+* Azure CLI
+
+**Process**<br>
+* Apache DistCp
+* Apache Kafka
+* C#
+* Apache Hive
+
+**Download**<br>
+* Apache Sqoop
+* MapReduce
+* RevoScaleR
+* Ambari Hive View
+
+Answer:
+* **Ingest**: Apache Sqoop
+* **Process**: Apache Kafka
+* **Download**: Ambari Hive View
+
+### Q45
+
+A company uses Azure SQL Database to store sales transaction data. Field sales employees need an offline copy of the database that includes last year’s sales on their laptops when there is no internet connection available.
+
+You need to create the offline export copy.
+
+Which three options can you use? 
+
+A. Export to a BACPAC file by using Azure Cloud Shell, and save the file to an Azure storage account<br>
+B. Export to a BACPAC file by using SQL Server Management Studio. Save the file to an Azure storage account<br>
+C. Export to a BACPAC file by using the Azure portal<br>
+D. Export to a BACPAC file by using Azure PowerShell and save the file locally<br>
+E. Export to a BACPAC file by using the SqlPackage utility<br>
+
+Answer
+* [B] Export to a BACPAC file by using SQL Server Management Studio. Save the file to an Azure storage account
+* [C] Export to a BACPAC file by using the Azure portal
+* [E] Export to a BACPAC file by using the SqlPackage utility
+
+### Q46
+
+You develop a data ingestion process that will import data to a Microsoft Azure SQL Data Warehouse. The data to be ingested resides in parquet files stored in an Azure Data Lake Gen 2 storage account.
+
+You need to load the data from the Azure Data Lake Gen 2 storage account into the Azure SQL Data Warehouse.
+
+Solution:<br>
+1. Create an **external data source** pointing to the Azure Data Lake Gen 2 storage account<br>
+2. Create an external file format and external table using the external data source<br>
+3. Load the data using the ```CREATE TABLE AS SELECT``` statement<br>
+
+Does the solution meet the goal?<br>
+A. Yes<br>
+B. No<br>
+
+Answer
+A
+
+### Q47
+
+You develop a data ingestion process that will import data to a Microsoft Azure SQL Data Warehouse. The data to be ingested resides in parquet files stored in an Azure Data Lake Gen 2 storage account.
+
+You need to load the data from the Azure Data Lake Gen 2 storage account into the Azure SQL Data Warehouse.
+
+Solution:<br>
+1. Create a **remote service binding** pointing to the Azure Data Lake Gen 2 storage account<br>
+2. Create an external file format and external table using the external data source<br>
+3. Load the data using the CREATE TABLE AS SELECT statement<br>
+
+Does the solution meet the goal?<br>
+A. Yes<br>
+B. No<br>
+
+Answer
+B
+
+### Q48
+
+You develop a data ingestion process that will import data to a Microsoft Azure SQL Data Warehouse. The data to be ingested resides in parquet files stored in an Azure Data Lake Gen 2 storage account.
+
+You need to load the data from the Azure Data Lake Gen 2 storage account into the Azure SQL Data Warehouse.
+
+Solution:<br>
+1. Create an external data source pointing to the Azure storage account<br>
+2. Create a workload group using the Azure storage account name as the pool name<br>
+3. Load the data using the CREATE TABLE AS SELECT statement<br>
+
+Does the solution meet the goal?<br>
+A. Yes<br>
+B. No<br>
+
+Answer
+B
+
+### Q49 
+
+You need to develop a pipeline for processing data. The pipeline must meet the following requirements:
+
+* Scale up and down resources for cost reduction
+* Use an in-memory data processing engine to speed up ETL and machine learning operations.
+* Use streaming capabilities
+* Provide the ability to code in SQL, Python, Scala, and R
+* Integrate workspace collaboration with Git
+
+What should you use?
+
+A. HDInsight Spark Cluster<br>
+B. Azure Stream Analytics<br>
+C. HDInsight Hadoop Cluster<br>
+D. Azure SQL Data Warehouse<br>
+E. HDInsight Kafka Cluster<br>
+F. HDInsight Storm Cluster<br>
+
+Answer
+A
+
+### Q50
+
+You implement an event processing solution using Microsoft Azure Stream Analytics.
+
+The solution must meet the following requirements:<br>
+* Ingest data from Blob storage<br>
+* Analyze data in real time<br>
+* Store processed data in Azure Cosmos DB<br>
+
+Which three actions should you perform in sequence? 
+
+**Actions**<br>
+* Create a query statement with the ```ORDER BY``` clause
+* Create a query statement with the ```SELECT INTO``` statement
+* Configure Blob storage for a reference data JOIN clause
+* Configure Azure Event Hub as input, select items with the ```TIMESTAMP BY``` clause
+* Set up Cosmos DB as the output
+* Configure Blob storage as input, select items with the ```TIMESTAMP BY``` clause
+
+Answer<br>
+* Configure Blob storage as input, select items with the ```TIMESTAMP BY``` clause
+* Set up Cosmos DB as the output
+* Create a query statement with the ```SELECT INTO``` statement
+
+### Q51
+
+A company plans to use Platform-as-a-Service (PaaS) to create the new data pipeline process. The process must meet the following requirements:
+
+**Ingest:**<br>
+* Access multiple data sources.<br>
+* Provide the ability to orchestrate workflow.<br>
+* Provide the capability to run SQL Server Integration Services packages.<br>
+
+**Store:**<br>
+* Optimize storage for big data workloads
+* Provide encryption of data at rest.
+* Operate with no size limits.
+
+**Prepare and Train:**<br>
+* Provide a fully-managed and interactive workspace for exploration and visualization.
+* Provide the ability to program in R, SQL, Python, Scala, and Java.
+* Provide seamless user authentication with Azure Active Directory.
+
+**Model & Serve:**<br>
+* Implement native columnar storage.
+* Support for the SQL language.
+* Provide support for structured streaming.
+
+You need to build the data integration pipeline.
+
+Which technologies should you use?
+
+**Ingest**<br>
+* Logic apps
+* Azure Data Factory
+* Azure Automation
+
+**Store**<br>
+* Azure Data Lake Storage
+* Azure Blob Storage
+* Azure Files
+
+**Prepare and Train**
+* HDInsight Apache Spark cluster
+* Azure Databricks
+* HDInsight Apache Storm cluster
+
+**Model and Server**<br>
+* HDInsight Apache KAfka cluster
+* Azure SQL Data Warehouse
+* Azure Data Lake Storage
+
+Answer
+* **Ingest**: Azure Data Factory
+* **Store**: Azure Data Lake Storage
+* **Prepare and Train**: Azure Databricks
+* **Model and Server**: Azure SQL Data Warehouse
+
