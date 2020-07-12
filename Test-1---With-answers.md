@@ -1381,3 +1381,5 @@ How should you complete the REST API segment
 <img src="/ignacio-alorre/MicrosoftAzure/blob/master/_img/test/test1.png" alt="test1" width="700"/>
 
 Answer
+* type: CSV
+* type: Microsoft.ServiceBus/EventHub
