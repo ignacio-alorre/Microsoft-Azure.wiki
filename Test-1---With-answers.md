@@ -1370,3 +1370,14 @@ Answer
 * **Prepare and Train**: Azure Databricks
 * **Model and Server**: Azure SQL Data Warehouse
 
+### Q52
+
+A company plans to analyze a continuous flow of data from a social media platform by using Microsoft Azure Stream Analytics. The incoming data is formatted as one record per row.
+
+You need to create the input stream.
+
+How should you complete the REST API segment
+
+<img src="/ignacio-alorre/MicrosoftAzure/blob/master/_img/test/test1.png" alt="test1" width="700"/>
+
+Answer
