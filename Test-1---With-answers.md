@@ -1383,3 +1383,359 @@ How should you complete the REST API segment
 Answer
 * type: CSV
 * type: Microsoft.ServiceBus/EventHub
+
+### Q53
+
+Your company plans to create an event processing engine to handle streaming data from Twitter.
+
+The data engineering team uses Azure Event Hubs to ingest the streaming data.
+
+You need to implement a solution that uses Azure Databricks to receive the streaming data from the Azure Event Hubs.
+
+Which three actions should you recommend be performed in sequence?
+
+**Actions**<br>
+* Create and configure a Notebook that consumes the streaming data
+* Import data from Blob storage
+* Use Environment variables to define the Apache Spark connection
+* Configure an ODBC or JDBC Connector
+* Deploy the Azure Databricks service
+* Deploy a Spark cluster and then attach the required libraries to the cluster
+
+Answer
+* Deploy the Azure Databricks service
+* Deploy a Spark cluster and then attach the required libraries to the cluster
+* Create and configure a Notebook that consumes the streaming data
+
+### Q54
+
+A company plans to develop solutions to perform batch processing of multiple sets of geospatial data.
+
+You need to implement the solutions.
+
+Which Azure services should you use?
+
+**Use a native client application to run interactive queries and batch processes**<u>
+* HDInsight Tools for Visual Studio
+* Hive View
+* HDInsight REST API
+* Azure Data Factory
+
+**Use a web browser to run interactive queries and batch processes**<u>
+* HDInsight Tools for Visual Studio
+* Hive View
+* HDInsight REST API
+* Azure PowerShell
+
+**Develop batch processing applications that use Azure HDInsight**<u>
+* HDInsight Tools for Visual Studio
+* Hive View
+* HDInsight REST API
+* NoSQL database
+
+Answer
+* **Use a native client application to run interactive queries and batch processes**: HDInsight Tools for Visual Studio 
+* **Use a web browser to run interactive queries and batch processes**: Hive View
+* **Develop batch processing applications that use Azure HDInsight**: HDInsight REST API
+
+### Q55
+
+You are creating a managed data warehouse solution on Microsoft Azure.
+
+You must use PolyBase to retrieve data from Azure Blob storage that resides in parquet format and load the data into a large table called FactSalesOrderDetails.
+
+You need to configure Azure SQL Data Warehouse to receive the data.
+
+Which four actions should you perform in sequence? To answer, move the appropriate actions from the list of actions to the answer area and arrange them in the correct order.
+
+**Actions**<br>
+* Create an external file format to map the parquet files
+* Load the data to a staging table
+* Create the external table FactSalesOrderDetails
+* Enable Transparent Data Encryption
+* Create an external data source for Azure Blob
+* Create a master key on database
+* Configure PolyBase to use Azure Blob storage
+
+Answer
+* Create a master key on database
+* Create an external data source for Azure Blob
+* Create an external data source for Azure Blob
+* Create the external table FactSalesOrderDetails
+
+### Q56
+
+You develop data engineering solutions for a company.
+
+You need to deploy a Microsoft Azure Stream Analytics job for an IoT solution. The solution must:
+
+* Minimize latency.
+* Minimize bandwidth usage between the job and IoT device.
+
+Which four actions should you perform in sequence?
+
+**Actions**<br>
+* Configure routes
+* Create an Azure Data Lake Storage container
+* Create an IoT Hub and add the Azure Stream Analytics module to the IoT Hub namespace
+* Create an Azure Stream Analytics edge job and configure job definition save location
+* Create an Azure Stream Analytics cloud job and configure job definition save location
+* Create an Azure Blob storage container
+* Configure Streaming Units
+
+**Answer**<br>
+* Create an IoT Hub and add the Azure Stream Analytics module to the IoT Hub namespace
+* Create an Azure Blob storage container
+* Create an Azure Stream Analytics edge job and configure job definition save location
+* Configure routes
+
+### Q57
+
+You have data stored in thousands of CSV files in Azure Data Lake Storage Gen2. Each file has a header row followed by a property formatted carriage return (/r) and line feed (/n).
+
+You are implementing a pattern that batch loads the files daily into an Azure SQL data warehouse by using PolyBase.
+
+You need to skip the header row when you import the files into the data warehouse.
+
+Which three actions should you perform in sequence? 
+
+**Actions**
+* Create an external data source that uses the abfs location
+* Create an external file format and set the First_Row option
+* Create an external data source that uses the Hadoop location
+* Create a database scoped credential that uses an OAuth2 token and a key
+* Use ```CREATE EXERNAL TABLE AS SELECT (CETAS)``` and create a view that removes the empty row
+
+Answer
+* Create an external file format and set the First_Row option
+* Create an external data source that uses the abfs location
+* Use ```CREATE EXERNAL TABLE AS SELECT (CETAS)``` and create a view that removes the empty row 
+
+### Q58
+
+You are creating a new notebook in Azure Databricks that will support R as the primary language but will also support Scala and SQL.
+
+Which switch should you use to switch between languages?
+
+A. %<language><br>
+B. \\[<language>]<br>
+C. \\(<language>)<br>
+D. @<Language><br>
+
+Answer:
+A
+
+### Q59
+
+You use Azure Stream Analytics to receive Twitter data from Azure Event Hubs and to output the data to an Azure Blob storage account.
+
+You need to output the count of tweets during the last five minutes every five minutes. Each tweet must only be counted once.
+
+Which windowing function should you use?
+
+A. a five-minute Session window<br>
+B. a five-minute Sliding window<br>
+C. a five-minute Tumbling window<br>
+D. a five-minute Hopping window that has one-minute hop<br>
+
+Answer
+C. a five-minute Tumbling window
+
+### Q60
+
+You are developing a solution that will stream to Azure Stream Analytics. The solution will have both streaming data and reference data.
+
+Which input type should you use for the reference data?
+
+A. Azure Cosmos DB<br>
+B. Azure Event Hubs<br>
+C. Azure Blob storage<br>
+D. Azure IoT Hub<br>
+
+Answer
+C. Azure Blob storage
+
+### Q61
+
+You are implementing Azure Stream Analytics functions.
+
+Which windowing function should you use for each requirement? To answer, select the appropriate options in the answer area.
+
+**Segment the data stream into distinct time segments that repeat but do not overlap**<br>
+* Hopping
+* Session
+* Sliding
+* Tumbling
+
+**Segment the data stream into distinct time segments that repeat and can overlap**<br>
+* Hopping
+* Session
+* Sliding
+* Tumbling
+
+**Segment the data stream to produce an output only when an event occurs**<br>
+* Hopping
+* Session
+* Sliding
+* Tumbling
+
+Answer
+* **Segment the data stream into distinct time segments that repeat but do not overlap**: Tumbling
+* **Segment the data stream into distinct time segments that repeat and can overlap**: Hopping
+* **Segment the data stream to produce an output only when an event occurs**: Sliding
+
+### Q62
+
+You have an Azure Data Lake Storage Gen2 account that contains JSON files for customers. The files contain two attributes named ```FirstName``` and ```LastName```.
+
+You need to copy the data from the JSON files to an Azure SQL data Warehouse table by using Azure Databricks. A new column must be created that concatenates the ```FirstName``` and ```LastName``` values.
+
+You create the following components:
+
+* A destination table in SQL Data Warehouse
+* An Azure Blob storage container
+* A service principal
+
+Which five actions should you perform in sequence next in a Databricks notebook?
+
+**Actions** 
+* Write the results to Data Lake Storage
+* Drop the data frame
+* Perform transformations on the data frame
+* Mount the Data Lake Storage onto DBFS
+* Perform transformations on the file
+* Read the file into a data frame
+* Specify a temporary folder to stage the data
+* Write the results to a table in SQL Data Warehouse
+
+Answer
+* Read the file into a data frame
+* Perform transformations on the data frame
+* Specify a temporary folder to stage the data
+* Write the results to a table in SQL Data Warehouse
+* Drop the data frame
+
+### Q63
+
+You have an Azure Storage account and an Azure SQL data warehouse by using Azure Data Factory. The solution must meet the following requirements:
+
+* Ensure that the data remains in the UK South region at all times.
+* Minimize administrative effort.
+
+Which type of integration runtime should you use?
+
+A. Azure integration runtime<br>
+B. Self-hosted integration runtime<br>
+C. Azure-SSIS integration runtime<br>
+
+Answer
+A
+
+### Q64
+
+You plan to perform batch processing in Azure Databricks once daily.
+
+Which type of Databricks cluster should you use?
+
+A. job<br>
+B. interactive<br>
+C. High Concurrency<br>
+
+Answer
+A
+
+### Q65
+
+You need to implement an Azure Databricks cluster that automatically connects to Azure Data Lake Storage Gen2 by using Azure Active Directory (Azure AD) integration.
+
+How should you configure the new cluster?
+
+**Cluster Mode**<br>
+* High Concurrency
+* Premium
+* Standard
+
+**Advanced option to enable**<br>
+* Azure Data Lake Storage Gen 1 Credential Passthrough
+* Table Access Control
+
+Answer
+* **Cluster Mode**: High Concurrency
+* **Advanced option to enable**: Azure Data Lake Storage Gen 1 Credential Passthrough
+
+### Q66
+
+**Background**<br>
+Proseware, Inc, develops and manages a product named Poll Taker. The product is used for delivering public opinion polling and analysis.
+
+Polling data comes from a variety of sources, including online surveys, house-to-house interviews, and booths at public events.
+
+**Polling data**<br>
+Polling data is stored in one of the two locations:
+
+* An on-premises Microsoft SQL Server 2019 database named PollingData
+* Azure Data Lake Gen 2
+
+Data in Data Lake is queried by using PolyBase
+
+**Poll metadata**<br>
+Each poll has associated metadata with information about the poll including the date and number of respondents. The data is stored as JSON.
+
+**Phone-based polling**<br>
+
+**Security**<br>
+* Phone-based poll data must only be uploaded by authorized users from authorized devices
+* Contractors must not have access to any polling data other than their own
+* Access to polling data must set on a per-active directory user basis
+
+**Data migration and loading**<br>
+* All data migration processes must use Azure Data Factory
+* All data migrations must run automatically during non-business hours
+* Data migrations must be reliable and retry when needed
+
+**Performance**<br>
+After six months, raw polling data should be moved to a storage account. The storage must be available in the event of a regional disaster. The solution must minimize costs.
+
+**Deployments**<br>
+* All deployments must be performed by using Azure DevOps. Deployments must use templates used in multiple environments
+* No credentials or secrets should be used during deployments
+
+**Reliability**<br>
+All services and processes must be resilient to a regional Azure outage.
+
+**Monitoring**<br>
+All Azure services must be monitored by using Azure Monitor. On-premises SQL Server performance must be monitored.
+
+### Q66.1
+
+You need to ensure that phone-based poling data can be analyzed in the PollingData database.
+
+How should you configure Azure Data Factory?
+
+A. Use a tumbling schedule trigger<br>
+B. Use an event-based trigger<br>
+C. Use a schedule trigger<br>
+D. Use manual execution<br>
+
+Answer
+C. Use a schedule trigger
+
+### Q66.2
+
+You need to ensure that Azure Data Factory pipelines can be deployed. How should you configure authentication and authorization for deployments? To answer, select the appropriate options in the answer choices.
+
+**Authorization**<br>
+* RBAC
+* DAC
+* MAC
+* Claims
+
+**Authentication**<br>
+* Service Principal
+* Kerberos
+* Certificate-based
+* Bearer Token
+
+Answer
+* **Authorization**: RBAC
+* **Authentication**: Service Principal
