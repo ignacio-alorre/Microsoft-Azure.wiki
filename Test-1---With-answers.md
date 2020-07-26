@@ -188,8 +188,8 @@ How should you provision the database instances? Each Azure SQL product may be u
 * Azure SQL Database Hyperscale
 
 **Database area**<br>
-* Daily Sales
-* Weekly Analysis
+* Daily Sales => _____________________
+* Weekly Analysis => _____________________
 
 <details>
   <summary>Answer</summary>
@@ -207,10 +207,10 @@ You need to migrate the databases to Microsoft Azure by using a backup process o
 
 Which data technology should you use?
 
-A. Azure SQL Database single database
-B. Azure SQL Data Warehouse
-C. Azure Cosmos DB
-D. Azure SQL Database Managed Instance
+A. Azure SQL Database single database<br>
+B. Azure SQL Data Warehouse<br>
+C. Azure Cosmos DB<br>
+D. Azure SQL Database Managed Instance<br>
 
 <details>
   <summary>Answer</summary>
