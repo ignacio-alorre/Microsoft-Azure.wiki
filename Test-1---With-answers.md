@@ -117,11 +117,11 @@ You need to implement the Azure SQL Database elastic pool to minimize cost.
 
 Which option or options should you configure?
 
-A. Number of transactions only
-B. eDTUs per database only
-C. Number of databases only
-D. CPU usage only
-E. eDTUs and max data size
+A. Number of transactions only<br>
+B. eDTUs per database only<br>
+C. Number of databases only<br>
+D. CPU usage only<br>
+E. eDTUs and max data size<br>
 
 <details>
   <summary>Answer</summary>
