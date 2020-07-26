@@ -40,6 +40,7 @@ Which four actions should you perform in sequence? To answer, move the appropria
 
 <details>
   <summary>Answer</summary>
+
   * Provision an Azure SQL Data Warehouse instance
   * Connect to the Blob storage by using SQL Server Management Studio
   * Build external tables by using SQL Server Management Studio
