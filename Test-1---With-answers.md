@@ -16,8 +16,13 @@ B. Apache Hadoop<br>
 C. Apache HBase<br>
 D. Apache Spark<br>
 
-Answer
-D
+
+<details>
+  <summary>Answer</summary>
+  D
+</details>
+
+
 
 ### Q2
 
@@ -1739,3 +1744,727 @@ You need to ensure that Azure Data Factory pipelines can be deployed. How should
 Answer
 * **Authorization**: RBAC
 * **Authentication**: Service Principal
+
+
+### Q67
+
+A company uses Microsoft Azure SQL Database to store sensitive company data. You encrypt the data and only allow access to specified users from specified locations.
+
+You must monitor data usage, and data copied from the system to prevent data leakage.
+
+You need to configure Azure SQL Database to email a specific user when data leakage occurs.
+
+Which three actions should you perform in sequence?
+
+**Actions**<br>
+* In Auditing enable Auditing
+* Configure the service to create alerts for threat detections of type Data Exfiltration
+* In Firewall and virtual networks, enable Allow access to Azure services
+* Enable advanced threat protection
+* Configure the service to send email alerts to security@contoso.com
+
+Answer
+* Enable advanced threat protection
+* Configure the service to send email alerts to security@contoso.com
+* Configure the service to create alerts for threat detections of type Data Exfiltration
+
+### Q68
+
+You develop data engineering solutions for a company. An application creates a database on Microsoft Azure.
+You have the following code:
+
+<img src="/ignacio-alorre/MicrosoftAzure/blob/master/_img/test/test2.png" alt="test2" width="700"/>
+
+Which database and authorization types are used?
+
+**Azure database type**<br>
+* Azure Cosmos DB
+* Azure SQL Database
+* Files
+* Blob
+
+**Key Type**<br>
+* Resource token
+* Master key
+* certificate
+
+Answer
+* **Azure database type**: Azure Cosmos DB
+* **Key Type**: Master Key
+
+
+### Q69
+
+You plan to use Microsoft Azure SQL Database instances with strict user access control. A user object must:
+
+* Move with the database if it is run elsewhere
+* Be able to create additional users
+
+You need to create the user object with correct permissions.
+
+Which two Transact-SQL commands should you run?
+
+* A. ALTER LOGIN Mary WITH PASSWORD = 'strong_password';
+* B. CREATE LOGIN Mary WITH PASSWORD = 'strong_password';
+* C. ALTER ROLE db_owner ADD MEMBER Mary;
+* D. CREATE USER Mary WITH PASSWORD = 'strong_password';
+* E. GRANT ALTER ANY USER TO Mary;
+
+Answer
+* D. CREATE USER Mary WITH PASSWORD = 'strong_password';  # Moving user if database is run elsewhere
+* C. ALTER ROLE db_owner ADD MEMBER Mary;  # User can create additional users
+
+### Q70
+
+You manage security for a database that supports a line of business application.
+
+Private and personal data stored in the database must be protected and encrypted.
+
+You need to configure the database to use Transparent Data Encryption (TDE).
+
+Which five actions should you perform in sequence?
+
+**Actions**<br>
+* Create a database encryption key using a certificate generated with the master key
+* Create a certificate and then create the transfer key using a password
+* Set the context to the master database
+* Create a master key using a password
+* Set the context to the company database
+* Enable encryption
+
+Answer
+* Create a master key using a password
+* Create a certificate and then create the transfer key using a password
+* Set the context to the company database
+* Create a database encryption key using a certificate generated with the master key
+* Enable encryption
+
+### Q71
+
+You plan to create a new single database instance of Microsoft Azure SQL Database.
+
+The database must only allow communication from the data engineer’s workstation. You must connect directly
+to the instance by using Microsoft SQL Server Management Studio.
+
+You need to create and configure the Database. Which three Azure PowerShell cmdlets should you use to
+develop the solution?
+
+**Azure PowerShell cmdlets**<br>
+* New-AzureRmSqlElasticPool
+* New-AzureRmSqlServerFirewallRule
+* New-AzureRmSqlServer
+* New-AzureRmSqlServerVirtualNetworkRule
+* New-AzureRmSqlDatabase
+
+Answer
+* New-AzureRmSqlServer
+* New-AzureRmSqlServerFirewallRule
+* New-AzureRmSqlDatabase
+
+### Q72
+
+Your company uses Azure SQL Database and Azure Blob Storage.
+
+All data at rest must be encrypted by using the company’s own key. The solution must minimize administrative
+effort and the impact to applications which use the database.
+
+You need to configure security.
+
+What should you implement?
+
+**Azure SQL Database**<br>
+* always encrypted
+* cell-level encryption
+* row-level security
+* transparent data encryption
+
+**Azure Storage**<br>
+* Azure disk encryption
+* secure transport layer security (TLS)
+* storage account keys
+* default storage service encryption
+
+Answer:
+* **Azure SQL Database**: transparent data encryption
+* **Azure Storage**: storage account keys
+
+### Q73
+
+You develop data engineering solutions for a company.
+
+A project requires the deployment of data to Azure Data Lake Storage.
+
+You need to implement role-based access control (RBAC) so that project members can manage the Azure
+Data Lake Storage resources.
+
+Which three actions should you perform? 
+
+* A. Assign Azure AD security groups to Azure Data Lake Storage.
+* B. Configure end-user authentication for the Azure Data Lake Storage account.
+* C. Configure service-to-service authentication for the Azure Data Lake Storage account.
+* D. Create security groups in Azure Active Directory (Azure AD) and add project members.
+* E. Configure access control lists (ACL) for the Azure Data Lake Storage account.
+
+Answer
+* E. Configure access control lists (ACL) for the Azure Data Lake Storage account.
+* D. Create security groups in Azure Active Directory (Azure AD) and add project members.
+* A. Assign Azure AD security groups to Azure Data Lake Storage.
+
+**Background**
+
+Proseware, Inc, develops and manages a product named Poll Taker. The product is used for delivering public opinion polling and analysis.
+
+Polling data comes from a variety of sources, including online surveys, house-to-house interviews, and booths at public events.
+
+**Polling data**<br>
+Polling data is stored in one of the two locations:
+* An on-premises Microsoft SQL Server 2019 database named PollingData
+* Azure Data Lake Gen 2
+
+Data in Data Lake is queried by using PolyBase
+
+**Poll metadata**<br>
+Each poll has associated metadata with information about the poll including the date and number of respondents. The data is stored as JSON.
+
+**Phone-based polling**<br>
+**Security**<br>
+* Phone-based poll data must only be uploaded by authorized users from authorized devices
+* Contractors must not have access to any polling data other than their own
+* Access to polling data must set on a per-active directory user basis
+
+**Data migration and loading**<br>
+* All data migration processes must use Azure Data Factory
+* All data migrations must run automatically during non-business hours
+* Data migrations must be reliable and retry when needed
+
+**Performance**<br>
+After six months, raw polling data should be moved to a storage account. The storage must be available in the
+event of a regional disaster. The solution must minimize costs.
+
+**Deployments**<br>
+* All deployments must be performed by using Azure DevOps. Deployments must use templates used in multiple environments
+* No credentials or secrets should be used during deployments
+
+**Reliability**<br>
+All services and processes must be resilient to a regional Azure outage.
+
+**Monitoring**<br>
+
+All Azure services must be monitored by using Azure Monitor. On-premises SQL Server performance must be monitored.
+
+You need to ensure polling data security requirements are met.
+
+Which security technologies should you use?
+
+**SQL Server**<br>
+* Azure Active Directory user
+* Domain Active Directory user
+* Managed Identity
+
+**PolyBase**
+* Database scoped credential
+* Database encryption key
+* Application role
+
+Answer
+* **SQL Server**: Azure Active Directory user
+* **PolyBase**: Database scoped credential
+
+[TODO] This question is rather large... from 85 to 90
+
+### Q74.1
+
+You develop data engineering solutions for a company.
+
+A project requires the deployment of resources to Microsoft Azure for batch data processing on Azure HDInsight. Batch processing will run daily and must:
+
+* Scale to minimize costs
+* Be monitored for cluster performance
+
+You need to recommend a tool that will monitor clusters and provide information to suggest how to scale.
+
+Solution: Monitor cluster load using the Ambari Web UI.
+
+Does the solution meet the goal?
+* Yes
+* No
+
+Answer
+No
+
+Solution: Monitor clusters by using Azure Log Analytics and HDInsight cluster management solutions.
+
+Does the solution meet the goal?
+
+* Yes
+* No
+
+Answer
+Yes
+
+Solution: Download Azure HDInsight cluster logs by using Azure PowerShell.
+
+Does the solution meet the goal?
+
+* Yes
+* No
+
+Answer
+No
+
+### Q75
+
+A company is planning to use Microsoft Azure Cosmos DB as the data store for an application. You have the following Azure CLI command:
+
+```
+az cosmosdb create -–name "cosmosdbdev1" –-resource-group "rgdev"
+```
+
+You need to minimize latency and expose the SQL API. How should you complete the command?
+
+```--default-consistency-level```<br>
+* Strong
+* Session
+* Eventual
+* Bounded staleness
+
+```--kind```<br>
+* Parse
+* MongoDB
+* GlobalDocumentDB
+
+Answer
+* ```--default-consistency-level```: Eventual
+* ```--kind```: GlobalDocumentDB
+
+### Q76
+
+A company has a Microsoft Azure HDInsight solution that uses different cluster types to process and analyze
+data. Operations are continuous.
+
+Reports indicate slowdowns during a specific time window.
+
+You need to determine a monitoring solution to track down the issue in the least amount of time.
+What should you use?
+
+* A. Azure Log Analytics log search query
+* B. Ambari REST API
+* C. Azure Monitor Metrics
+* D. HDInsight .NET SDK
+* E. Azure Log Analytics alert rule query
+
+Answer
+* B. Ambari REST API
+
+### Q77
+
+You manage a solution that uses Azure HDInsight clusters.
+
+You need to implement a solution to monitor cluster performance and status.
+
+Which technology should you use?
+
+* A. Azure HDInsight .NET SDK
+* B. Azure HDInsight REST API
+* C. Ambari REST API
+* D. Azure Log Analytics
+* E. Ambari Web UI
+
+Answer
+E. Ambari Web UI
+
+### Q78
+
+You configure monitoring for a Microsoft Azure SQL Data Warehouse implementation. The implementation
+uses PolyBase to load data from comma-separated value (CSV) files stored in Azure Data Lake Gen 2 using
+an external table.
+
+Files with an invalid schema cause errors to occur.
+
+You need to monitor for an invalid schema error.
+
+For which error should you monitor?
+
+* A. EXTERNAL TABLE access failed due to internal error: 'Java exception raised on
+call to HdfsBridge_Connect: Error
+[com.microsoft.polybase.client.KerberosSecureLogin] occurred while accessing
+external file.'
+
+* B. EXTERNAL TABLE access failed due to internal error: 'Java exception raised on
+call to HdfsBridge_Connect: Error [No FileSystem for scheme: wasbs] occurred
+while accessing external file.'
+
+* C. Cannot execute the query "Remote Query" against OLE DB provider "SQLNCLI11":
+for linked server "(null)", Query aborted- the maximum reject threshold (o
+rows) was reached while reading from an external source: 1 rows rejected out of
+total 1 rows processed.
+
+* D. EXTERNAL TABLE access failed due to internal error: 'Java exception raised on
+call to HdfsBridge_Connect: Error [Unable to instantiate LoginClass] occurred
+while accessing external file.'
+
+Answer
+C
+
+### Q79
+
+A company uses Azure Data Lake Gen 1 Storage to store big data related to consumer behavior.
+
+You need to implement logging.
+
+Solution: Use information stored in Azure Active Directory reports.
+
+Does the solution meet the goal?
+
+* Yes
+* No
+
+Answer
+No
+
+Solution: Configure Azure Data Lake Storage diagnostics to store logs and metrics in a storage account.
+
+Does the solution meet the goal?
+
+* Yes
+* No
+
+Answer
+Yes
+
+Solution: Configure an Azure Automation runbook to copy events.
+
+Does the solution meet the goal?
+
+* Yes
+* No
+
+Answer
+No
+
+### Q80
+
+Your company uses several Azure HDInsight clusters.
+
+The data engineering team reports several errors with some applications using these clusters.
+
+You need to recommend a solution to review the health of the clusters.
+
+What should you include in your recommendation?
+
+* A. Azure Automation
+* B. Log Analytics
+* C. Application Insights
+
+Answer
+B
+
+### Q81
+
+Your company uses Microsoft Azure SQL Database configured with Elastic pools. You use Elastic Database
+jobs to run queries across all databases in the pool.
+
+You need to analyze, troubleshoot, and report on components responsible for running Elastic Database jobs.
+
+You need to determine the component responsible for running job service tasks.
+
+Which components should you use for each Elastic pool job services task? 
+
+**Components**<br>
+* Control Database
+* Azure Service Bus
+* Azure Storage
+* Job Service
+
+**Task**<br>
+* Execution results and diagnostics: __________
+* Job launcher and tracker: __________
+* Job metadata and state: ___________
+
+Answer<br>
+* Execution results and diagnostics: Azure Storage
+* Job launcher and tracker: Job Service
+* Job metadata and state: Control Database
+
+### Q82
+
+Contoso, Ltd. plans to configure existing applications to use Azure SQL Database.
+
+When security-related operations occur, the security team must be informed.
+
+You need to configure Azure Monitor while minimizing administrative effort.
+
+Which three actions should you perform?
+
+* A. Create a new action group to email alerts@contoso.com.
+* B. Use alerts@contoso.com as an alert email address.
+* C. Use all security operations as a condition.
+* D. Use all Azure SQL Database servers as a resource.
+* E. Query audit log entries as a condition.
+
+Answer<br>
+* C. Use all security operations as a condition.
+* B. Use alerts@contoso.com as an alert email address.
+* A. Create a new action group to email alerts@contoso.com.
+
+### Q83
+
+You have a container named Sales in an Azure Cosmos DB database. Sales has 120 GB of data. Each entry in
+Sales has the following structure.
+
+```json
+{
+  OrderId: number,
+  OrderDetailId: number,
+  ProudctName: string,
+  # Other information that might vary
+}
+```
+
+The partition key is set to the ```OrderId``` attribute.
+
+Users report that when they perform queries that retrieve data by ```ProductName```, the queries take longer than
+expected to complete.
+
+You need to reduce the amount of time it takes to execute the problematic queries.
+
+Solution: You create a lookup collection that uses ```ProductName``` as a partition key.
+
+Does this meet the goal?
+
+* Yes
+* No
+
+Answer
+No
+
+Solution: You create a lookup collection that uses ```ProductName``` as a partition key and ```OrderId``` as a value.
+
+Does this meet the goal?
+
+A. Yes
+B. No
+
+Answer: 
+A
+
+Solution: You change the partition key to include ```ProductName```.
+
+Does this meet the goal?
+A. Yes
+B. No
+
+Answer: 
+B
+
+### Q84
+
+You have a new Azure Data Factory environment.
+
+You need to periodically analyze pipeline executions from the last 60 days to identify trends in execution
+durations. The solution must use Azure Log Analytics to query the data and create charts.
+
+Which diagnostic settings should you configure in Data Factory?
+
+**Log Type**<br>
+* ActivityRuns
+* AllMetrics
+* PipelineRuns
+* TriggerRuns
+
+**Storage location**<br>
+* An Azure event hub
+* An Azure Storage account
+* Azure Cosmost DB
+* Azure Log Analytics
+
+Answer
+* **Log Type**: PipelineRuns
+* **Storage location**: An Azure Storage account
+
+
+### Q85
+
+You are implementing automatic tuning mode for Azure SQL databases.
+
+Automatic tuning is configured as shown in the following table.
+
+<img src="/ignacio-alorre/MicrosoftAzure/blob/master/_img/test/test1.png" alt="test1" width="700"/>
+
+For each of the following statements, select Yes if the statement is true.
+
+* Force Plan for the database is ON: __________
+* Create Index for the database is ON: ____________
+* Drop Index for the database is ON: ____________
+
+Answer
+* Force Plan for the database is ON: Yes
+* Create Index for the database is ON: Yes
+* Drop Index for the database is ON: No
+
+### Q86
+
+You need to receive an alert when Azure SQL Data Warehouse consumes the maximum allotted resources.
+
+Which resource type and signal should you use to create the alert in Azure Monitor?
+
+**Resource Type**<br>
+* Resource group
+* SQL server
+* SQL data warehouse
+* Subscription
+
+**Signal**<br>
+* CPU used
+* Data IO percentage
+* DWU limit
+* DWU used
+
+Answer
+* **Resource Type**: SQL data warehouse
+* **Signal**: DWU limit
+
+### Q86
+
+You have an Azure SQL database that has masked columns.
+
+You need to identify when a user attempts to infer data from the masked columns.
+
+What should you use?
+
+* A. Azure Advanced Threat Protection (ATP)
+* B. custom masking rules
+* C. Transparent Data Encryption (TDE)
+* D. auditing
+
+Answer
+D. auditing
+
+### Q87
+
+**Background**<br>
+Proseware, Inc, develops and manages a product named Poll Taker. The product is used for delivering public
+opinion polling and analysis.
+
+Polling data comes from a variety of sources, including online surveys, house-to-house interviews, and booths
+at public events.
+
+**Polling data**<br>
+Polling data is stored in one of the two locations:
+
+* An on-premises Microsoft SQL Server 2019 database named PollingData
+* Azure Data Lake Gen 2
+
+Data in Data Lake is queried by using PolyBase
+
+**Poll metadata**<br>
+Each poll has associated metadata with information about the poll including the date and number of
+respondents. The data is stored as JSON.
+
+**Phone-based polling**<br>
+**Security**
+* Phone-based poll data must only be uploaded by authorized users from authorized devices
+* Contractors must not have access to any polling data other than their own
+* Access to polling data must set on a per-active directory user basis
+
+**Data migration and loading**<br>
+* All data migration processes must use Azure Data Factory
+* All data migrations must run automatically during non-business hours
+* Data migrations must be reliable and retry when needed
+
+**Performance**<br>
+After six months, raw polling data should be moved to a storage account. The storage must be available in the
+event of a regional disaster. The solution must minimize costs.
+
+**Deployments**<br>
+* All deployments must be performed by using Azure DevOps. Deployments must use templates used in multiple environments
+* No credentials or secrets should be used during deployments
+
+**Reliability**<br>
+All services and processes must be resilient to a regional Azure outage.
+
+**Monitoring**<br>
+All Azure services must be monitored by using Azure Monitor. On-premises SQL Server performance must be monitored.
+
+
+
+You need to ensure phone-based polling data upload reliability requirements are met. How should you configure monitoring?
+
+**Metric**<br>
+* FileCount
+* BlobCapacity
+* FileCapacity
+
+**Aggregation**<br>
+* Avg
+* Sum
+
+Answer<br>
+* **Metric**: FileCapacity
+* **Aggregation**: Avg
+
+
+### Q88
+
+A company has a real-time data analysis solution that is hosted on Microsoft Azure. The solution uses Azure
+Event Hub to ingest data and an Azure Stream Analytics cloud job to analyze the data. The cloud job is
+configured to use 120 Streaming Units (SU).
+
+You need to optimize performance for the Azure Stream Analytics job.
+
+Which two actions should you perform? 
+
+* A. Implement event ordering
+* B. Scale the SU count for the job up
+* C. Implement Azure Stream Analytics user-defined functions (UDF)
+* D. Scale the SU count for the job down
+* E. Implement query parallelization by partitioning the data output
+* F. Implement query parallelization by partitioning the data input
+
+Answer:
+* B. Scale the SU count for the job up
+* F. Implement query parallelization by partitioning the data input
+
+### Q89
+
+You manage a process that performs analysis of daily web traffic logs on an HDInsight cluster. Each of the 250
+web servers generates approximately 10 megabytes (MB) of log data each day. All log data is stored in a single
+folder in Microsoft Azure Data Lake Storage Gen 2.
+
+You need to improve the performance of the process.
+
+Which two changes should you make? 
+
+* A. Combine the daily log files for all servers into one file
+* B. Increase the value of the ```mapreduce.map.memory``` parameter
+* C. Move the log files into folders so that each day’s logs are in their own folder
+* D. Increase the number of worker nodes
+* E. Increase the value of the ```hive.tez.container.size``` parameter
+
+Answer
+* A. Combine the daily log files for all servers into one file
+* C. Move the log files into folders so that each day’s logs are in their own folder
+
+### Q90
+
+A company builds an application to allow developers to share and compare code. The conversations, code
+snippets, and links shared by people in the application are stored in a Microsoft Azure SQL Database instance.
+The application allows for searches of historical conversations and code snippets.
+
+When users share code snippets, the code snippet is compared against previously share code snippets by
+using a combination of Transact-SQL functions including ```SUBSTRING```, ```FIRST_VALUE```, and ```SQRT```. If a match
+is found, a link to the match is added to the conversation.
+
+Customers report the following issues:
+
+* Delays occur during live conversations
+* A delay occurs before matching links appear after code snippets are added to conversations
+
+You need to resolve the performance issues.
+
+Which technologies should you use?
+
+Technologies:
+
+* **Delays in conversations**: __________________
+* **Delays in match links**: ____________________
