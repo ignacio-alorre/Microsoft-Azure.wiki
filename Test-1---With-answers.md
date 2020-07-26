@@ -28,23 +28,23 @@ D. Apache Spark<br>
 
 You develop data engineering solutions for a company. You must migrate data from Microsoft Azure Blob storage to an Azure SQL Data Warehouse for further transformation. You need to implement the solution.
 
-Which four actions should you perform in sequence? To answer, move the appropriate actions from the list of actions to the answer area and arrange them in the correct order.
+Which four actions should you perform in sequence? 
 
-* Provision an Azure SQL Data Warehouse instance
-* Connect to the Blob storage container by using SQL Server Management Studio
-* Provision an Azure Blob storage container
-* Run Transact-SQL statements to load data
-* Connect to the Azure SQL Data Warehouse by using SQL Server Management Studio
-* Build external tables by using Azure portal
-* Build external tables by using SQK Server Management Studio
+* A. Provision an Azure SQL Data Warehouse instance
+* B. Connect to the Blob storage container by using SQL Server Management Studio
+* C. Provision an Azure Blob storage container
+* D. Run Transact-SQL statements to load data
+* E. Connect to the Azure SQL Data Warehouse by using SQL Server Management Studio
+* F. Build external tables by using Azure portal
+* G. Build external tables by using SQL Server Management Studio
 
 <details>
   <summary>Answer</summary>
 
-  * Provision an Azure SQL Data Warehouse instance
-  * Connect to the Blob storage by using SQL Server Management Studio
-  * Build external tables by using SQL Server Management Studio
-  * Run Transact-SQL statements to load data
+  * A. Provision an Azure SQL Data Warehouse instance
+  * B. Connect to the Blob storage by using SQL Server Management Studio
+  * G. Build external tables by using SQL Server Management Studio
+  * D. Run Transact-SQL statements to load data
 </details>
 
 
