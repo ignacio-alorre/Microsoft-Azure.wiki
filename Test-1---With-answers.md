@@ -2713,3 +2713,32 @@ Technologies:
 
 * **Delays in conversations**: __________________
 * **Delays in match links**: ____________________
+
+<details>
+  <summary>Answer</summary>
+
+  * **Delays in conversations**: memory optimised table
+  * **Delays in match links**: materialized view
+</details>
+
+### Q91
+
+You manage a Microsoft Azure SQL Data Warehouse Gen 2.
+
+Users report slow performance when they run commonly used queries. Users do not report performance
+changes for infrequently used queries.
+
+You need to monitor resource utilization to determine the source of the performance issues.
+
+Which metric should you monitor?
+
+* A. Cache used percentage
+* B. Local tempdb percentage
+* C. DWU percentage
+* D. CPU percentage
+* E. Data IO percentage
+
+<details>
+  <summary>Answer</summary>
+  A
+</details>
