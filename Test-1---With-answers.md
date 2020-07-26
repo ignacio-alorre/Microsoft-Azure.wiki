@@ -39,8 +39,7 @@ Which four actions should you perform in sequence? To answer, move the appropria
 * Build external tables by using SQK Server Management Studio
 
 <details>
-  <summary>Answer</summary>
-
+  <summary>Answer</summary><br>
   * Provision an Azure SQL Data Warehouse instance
   * Connect to the Blob storage by using SQL Server Management Studio
   * Build external tables by using SQL Server Management Studio
