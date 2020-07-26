@@ -39,7 +39,8 @@ Which four actions should you perform in sequence? To answer, move the appropria
 * Build external tables by using SQK Server Management Studio
 
 <details>
-  <summary>Answer</summary><br>
+  <summary>Answer</summary>
+
   * Provision an Azure SQL Data Warehouse instance
   * Connect to the Blob storage by using SQL Server Management Studio
   * Build external tables by using SQL Server Management Studio
@@ -192,6 +193,7 @@ How should you provision the database instances? Each Azure SQL product may be u
 
 <details>
   <summary>Answer</summary>
+
   * Daily Sales => Azure SQL Database elastic pools [Because of requirement: maximize performance and minimize cost]
   * Weekly Analysis => Azure SQL Database Hyperscale [Since it will receive a big peak once per week]
 </details>
@@ -251,6 +253,7 @@ E. Cassandra API<br>
 
 <details>
   <summary>Answer</summary>
+
   * B [MongoDB document database, accepts key-value]
   * E [Cassandra accepts wide-column models]
 </details>
@@ -325,6 +328,7 @@ Select and Place:
 
 <details>
   <summary>Answer</summary>
+
 **Notes**
 * Data you don't need to retain -> You delete it
 * Daily data (```snapshots```) you need to keep you send to ```tierToCool```
@@ -423,6 +427,7 @@ Which four actions should you perform in sequence?
 
 <details>
   <summary>Answer</summary>
+
   * Create a new Azure Data Lake Storage account with Azure Key Vault managed encryption keys
   * Select and configure an encryption key storage container
   * Add an access policy for the new Azure Data Lake account to the key storage container
@@ -514,6 +519,7 @@ You need to identify the correct technologies to build the Lambda architecture.
 
 <details>
   <summary>Answer</summary>
+
   * **Data storage**: Azure Data Lake Store
   * **Batch Processing**: HDInsight Spark
   * **Analytical data store**: Azure SQL Data Warehouse
@@ -539,6 +545,7 @@ Which three actions should you perform in sequence?
 
 <details>
   <summary>Answer</summary>
+
   * Deploy an Azure Data Factory
   * From the on-premises network, install and configure a self-hosted runtime
   * Configure a linked service to connect to the SQL Server instance
@@ -632,6 +639,7 @@ Which three components should you create in sequence?
 
 <details>
   <summary>Answer</summary>
+
   * a database scoped credential
   * an external data source
   * an external file format
@@ -738,6 +746,7 @@ Which three actions should you perform in sequence in a stored procedure?
 
 <details>
   <summary>Answer</summary>
+
   * Create an empty table named SalesFact_Work that has the same schema as SalesFact
   * Switch the partition containing the stale data from SalesFact to SalesFact_Work
   * Drop the SalesFact_work table
@@ -824,6 +833,7 @@ Which three actions should you perform in sequence?
 
 <details>
   <summary>Answer</summary>
+
   * Create a deployment artefact containing an extracted Azure Resource Manager template
   * Parameterise deployment by using the Azure Resource Manager template parameter file
   * Configure Azure DevOps to deploy the deployment artefact
@@ -849,6 +859,7 @@ How should you configure the storage account? To answer, drag the appropriate Co
 
 <details>
   <summary>Answer</summary>
+
   * Account type: StorageV2
   * Replication type: RA-GRS
 </details>
@@ -924,6 +935,7 @@ What should you use?
 
 <details>
   <summary>Answer</summary>
+
   * API: SQL Table [Since the migration is to a SQL Database]
   * Consistency level: Strong [They want a stable solution]
 </details>
@@ -960,7 +972,9 @@ How should you configure Table1?
 
 <details>
   <summary>Answer</summary>
+
   [The Mechanical workflow has a 1TB table which suffers large aggregations **on a single column**]
+
   * Table Type: Hash distributed
   * Index Type: Clustered columnstore
 </details>
@@ -1081,6 +1095,7 @@ You need to create the pipeline system. Which component should you use?
 
 <details>
   <summary>Answer</summary>
+
   * **Extract SQL data on-premises**: Source
   * **Load SQL data warehouse**: Self-hosted integration runtime
 </details>
@@ -1104,6 +1119,7 @@ Which five actions should you perform in sequence?
 
 <details>
   <summary>Answer</summary>
+
   * Create an HDInsight cluster with the Spark cluster type
   * Create a Jupyter Notebook
   * Create a hvac table
@@ -1132,6 +1148,7 @@ Which three actions should you perform in sequence?
 
 <details>
   <summary>Answer</summary>
+
   * Create a virtual private network (VPN) connection from on-premises to Microsoft Azure
   * Create an Azure Data Factory resource
   * Configure a self-hosted integration runtime
@@ -1181,6 +1198,7 @@ You need to identify the correct technologies to build the Lambda architecture u
 
 <details>
   <summary>Answer</summary>
+
   * **Ingestion**: Azure Event Hub
   * **Stream processing**: Azure Stream Analytics
   * **Analytical Data Store**: SQL Data Warehouse
@@ -1204,6 +1222,7 @@ F. Event Hub instance<br>
 
 <details>
   <summary>Answer</summary>
+
   * Event Hub instance
   * Logic App that sends Twitter posts which have target keywords to Azure
   * Azure Stream Analytics Job that queries Twitter data from an Event Hub
@@ -1273,6 +1292,7 @@ Which technologies should you use?
 
 <details>
   <summary>Answer</summary>
+
   * **Ingest**: Apache Sqoop
   * **Process**: Apache Kafka
   * **Download**: Ambari Hive View
@@ -1294,6 +1314,7 @@ E. Export to a BACPAC file by using the SqlPackage utility<br>
 
 <details>
   <summary>Answer</summary>
+
   * [B] Export to a BACPAC file by using SQL Server Management Studio. Save the file to an Azure storage account
   * [C] Export to a BACPAC file by using the Azure portal
   * [E] Export to a BACPAC file by using the SqlPackage utility
@@ -1404,6 +1425,7 @@ Which three actions should you perform in sequence?
 
 <details>
   <summary>Answer</summary>
+
   * Configure Blob storage as input, select items with the ```TIMESTAMP BY``` clause
   * Set up Cosmos DB as the output
   * Create a query statement with the ```SELECT INTO``` statement
@@ -1460,6 +1482,7 @@ Which technologies should you use?
 
 <details>
   <summary>Answer</summary>
+
   * **Ingest**: Azure Data Factory
   * **Store**: Azure Data Lake Storage
   * **Prepare and Train**: Azure Databricks
@@ -1479,6 +1502,7 @@ How should you complete the REST API segment
 
 <details>
   <summary>Answer</summary>
+
   * type: CSV
   * type: Microsoft.ServiceBus/EventHub
 </details>
@@ -1504,6 +1528,7 @@ Which three actions should you recommend be performed in sequence?
 
 <details>
   <summary>Answer</summary>
+
   * Deploy the Azure Databricks service
   * Deploy a Spark cluster and then attach the required libraries to the cluster
   * Create and configure a Notebook that consumes the streaming data
@@ -1538,6 +1563,7 @@ Which Azure services should you use?
 
 <details>
   <summary>Answer</summary>
+
   * **Use a native client application to run interactive queries and batch processes**: HDInsight Tools for Visual Studio 
   * **Use a web browser to run interactive queries and batch processes**: Hive View
   * **Develop batch processing applications that use Azure HDInsight**: HDInsight REST API
@@ -1564,6 +1590,7 @@ Which four actions should you perform in sequence? To answer, move the appropria
 
 <details>
   <summary>Answer</summary>
+
   * Create a master key on database
   * Create an external data source for Azure Blob
   * Create an external data source for Azure Blob
@@ -1593,6 +1620,7 @@ Which four actions should you perform in sequence?
 
 <details>
   <summary>Answer</summary>
+
   * Create an IoT Hub and add the Azure Stream Analytics module to the IoT Hub namespace
   * Create an Azure Blob storage container
   * Create an Azure Stream Analytics edge job and configure job definition save location
@@ -1618,6 +1646,7 @@ Which three actions should you perform in sequence?
 
 <details>
   <summary>Answer</summary>
+
   * Create an external file format and set the First_Row option
   * Create an external data source that uses the abfs location
   * Use ```CREATE EXERNAL TABLE AS SELECT (CETAS)``` and create a view that removes the empty row 
@@ -1700,6 +1729,7 @@ Which windowing function should you use for each requirement? To answer, select 
 
 <details>
   <summary>Answer</summary>
+
   * **Segment the data stream into distinct time segments that repeat but do not overlap**: Tumbling
   * **Segment the data stream into distinct time segments that repeat and can overlap**: Hopping
   * **Segment the data stream to produce an output only when an event occurs**: Sliding
@@ -1732,6 +1762,7 @@ Which five actions should you perform in sequence next in a Databricks notebook?
 
 <details>
   <summary>Answer</summary>
+
   * Read the file into a data frame
   * Perform transformations on the data frame
   * Specify a temporary folder to stage the data
@@ -1790,6 +1821,7 @@ How should you configure the new cluster?
 
 <details>
   <summary>Answer</summary>
+
   * **Cluster Mode**: High Concurrency
   * **Advanced option to enable**: Azure Data Lake Storage Gen 1 Credential Passthrough
 </details>
@@ -1873,6 +1905,7 @@ You need to ensure that Azure Data Factory pipelines can be deployed. How should
 
 <details>
   <summary>Answer</summary>
+
   * **Authorization**: RBAC
   * **Authentication**: Service Principal
 </details>
@@ -1896,6 +1929,7 @@ Which three actions should you perform in sequence?
 
 <details>
   <summary>Answer</summary>
+
   * Enable advanced threat protection
   * Configure the service to send email alerts to security@contoso.com
   * Configure the service to create alerts for threat detections of type Data Exfiltration
@@ -1923,6 +1957,7 @@ Which database and authorization types are used?
 
 <details>
   <summary>Answer</summary>
+
   * **Azure database type**: Azure Cosmos DB
   * **Key Type**: Master Key
 </details>
@@ -1946,6 +1981,7 @@ Which two Transact-SQL commands should you run?
 
 <details>
   <summary>Answer</summary>
+
   * D. CREATE USER Mary WITH PASSWORD = 'strong_password';  # Moving user if database is run elsewhere
   * C. ALTER ROLE db_owner ADD MEMBER Mary;  # User can create additional users
 </details>
@@ -1971,6 +2007,7 @@ Which five actions should you perform in sequence?
 
 <details>
   <summary>Answer</summary>
+
   * Create a master key using a password
   * Create a certificate and then create the transfer key using a password
   * Set the context to the company database
@@ -1997,6 +2034,7 @@ develop the solution?
 
 <details>
   <summary>Answer</summary>
+
   * New-AzureRmSqlServer
   * New-AzureRmSqlServerFirewallRule
   * New-AzureRmSqlDatabase
@@ -2027,6 +2065,7 @@ What should you implement?
 
 <details>
   <summary>Answer</summary>
+
   * **Azure SQL Database**: transparent data encryption
   * **Azure Storage**: storage account keys
 </details>
@@ -2051,6 +2090,7 @@ Which three actions should you perform?
 
 <details>
   <summary>Answer</summary>
+
   * E. Configure access control lists (ACL) for the Azure Data Lake Storage account.
   * D. Create security groups in Azure Active Directory (Azure AD) and add project members.
   * A. Assign Azure AD security groups to Azure Data Lake Storage.
@@ -2115,6 +2155,7 @@ Which security technologies should you use?
 
 <details>
   <summary>Answer</summary>
+
   * **SQL Server**: Azure Active Directory user
   * **PolyBase**: Database scoped credential
 </details>
@@ -2190,6 +2231,7 @@ You need to minimize latency and expose the SQL API. How should you complete the
 
 <details>
   <summary>Answer</summary>
+
   * ```--default-consistency-level```: Eventual
   * ```--kind```: GlobalDocumentDB
 </details>
@@ -2357,6 +2399,7 @@ Which components should you use for each Elastic pool job services task?
 
 <details>
   <summary>Answer</summary>
+
   * Execution results and diagnostics: Azure Storage
   * Job launcher and tracker: Job Service
   * Job metadata and state: Control Database
@@ -2380,6 +2423,7 @@ Which three actions should you perform?
 
 <details>
   <summary>Answer</summary>
+
   * C. Use all security operations as a condition.
   * B. Use alerts@contoso.com as an alert email address.
   * A. Create a new action group to email alerts@contoso.com.
@@ -2465,6 +2509,7 @@ Which diagnostic settings should you configure in Data Factory?
 
 <details>
   <summary>Answer</summary>
+
   * **Log Type**: PipelineRuns
   * **Storage location**: An Azure Storage account
 </details>
@@ -2485,6 +2530,7 @@ For each of the following statements, select Yes if the statement is true.
 
 <details>
   <summary>Answer</summary>
+
   * Force Plan for the database is ON: Yes
   * Create Index for the database is ON: Yes
   * Drop Index for the database is ON: No
@@ -2510,6 +2556,7 @@ Which resource type and signal should you use to create the alert in Azure Monit
 
 <details>
   <summary>Answer</summary>
+
   * **Resource Type**: SQL data warehouse
   * **Signal**: DWU limit
 </details>
@@ -2591,6 +2638,7 @@ You need to ensure phone-based polling data upload reliability requirements are 
 
 <details>
   <summary>Answer</summary>
+
   * **Metric**: FileCapacity
   * **Aggregation**: Avg
 </details>
@@ -2614,6 +2662,7 @@ Which two actions should you perform?
 
 <details>
   <summary>Answer</summary>
+
   * B. Scale the SU count for the job up
   * F. Implement query parallelization by partitioning the data input
 </details>
@@ -2636,6 +2685,7 @@ Which two changes should you make?
 
 <details>
   <summary>Answer</summary>
+
   * A. Combine the daily log files for all servers into one file
   * C. Move the log files into folders so that each day’s logs are in their own folder
 </details>
